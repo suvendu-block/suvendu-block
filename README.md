@@ -1,5 +1,9 @@
 # Suvendu
 
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1400&color=58A6FF&width=520&lines=Backend+Engineer;AI+Engineer;Web3+Developer" alt="Backend Engineer, AI Engineer, and Web3 Developer" />
+</p>
+
 Backend engineer, AI engineer, and Web3 developer building scalable systems and intelligent applications.
 
 ## About
@@ -27,6 +31,12 @@ Ethereum, Solidity, Foundry, Hardhat, OpenZeppelin, viem, wagmi, Chainlink
 
 **Infrastructure**  
 Docker, Kubernetes, AWS, GitHub Actions, Nginx, Linux, Terraform
+
+## Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,python,rust,solidity,postgres,docker&theme=dark" height="48" alt="TypeScript, Python, Rust, Solidity, PostgreSQL, and Docker" />
+</p>
 
 ## Links
 
